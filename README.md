@@ -116,10 +116,20 @@ A **Streamlit web application** was developed to demonstrate real-time predictio
 - Displays results instantly
 
 ---
-
 ## 🚀 How to Run the Project
 
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/PhuongThaoNguyen04/Heart-Disease-Prediction.git
 cd Heart-Disease-Prediction
+```
+
+### 2. Install dependencies
+```bash
+pip install -r requirements.txt
+``` 
+
+### 3. Run Streamlit app
+```bash
+streamlit run app.py
+```
