@@ -133,3 +133,16 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+---
+## 📸 Screenshots
+
+## Model comparision (ROC curve)
+
+<img width="1599" height="626" alt="ROC curve" src="https://github.com/user-attachments/assets/02b34655-d493-4c2a-b3da-8b72edf99b4a" />
+
+## SHAP explaination plot
+
+<img width="451" height="377" alt="SHAP" src="https://github.com/user-attachments/assets/e29d39f4-35ca-41f0-b27b-c9c0358be27b" />
+
+## Streamlit app interface
+
